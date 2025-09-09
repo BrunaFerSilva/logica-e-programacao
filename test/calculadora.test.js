@@ -1,0 +1,19 @@
+const { somarDoisNumeros } = require('../src/calculadora');
+const { expect } = require('chai'); 
+
+describe('Testes da Função da Soma', function () {
+   it(' A função deve ser capaz de somar dois números positivo', function () {
+      //Coleta o resultado da função
+      const resultadoDaSoma = somarDoisNumeros (5,3);
+      //Compara o resultado com o valor que você espera
+      expect(resultadoDaSoma).to.equal(8);
+   });
+
+   it('A Função deve ser capaz de somar dois números negativo', function () {
+      //Coleta o resultado da função
+      const resultadoDaSoma = somarDoisNumeros (50,-15);
+      //Compara o resultado com o valor que você espera
+      expect(resultadoDaSoma).to.equal(35);
+   });
+});
+
